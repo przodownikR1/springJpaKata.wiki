@@ -1,0 +1,1 @@
+https://github.com/przodownikR1/springJpaKata/blob/master/docs/hib_jpa_pl.adoc
