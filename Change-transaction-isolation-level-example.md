@@ -1,0 +1,1 @@
+http://www.byteslounge.com/tutorials/spring-change-transaction-isolation-level-example
